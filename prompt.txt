@@ -1,0 +1,6 @@
+Build entry 2 for the make.fun bounty u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64 ("Your Bus Drove Right Past Your Stop - One-Sentence Excuse"): one funny, specific sentence spoken by the bus itself, with everyday detail.
+
+Title: Not Seating You Two Together Again
+Sentence: Sorry, Marta — at 8:03 your ex Daniel got on at Elm still wearing the ring he never gave back, and after the March 14 incident report I am not seating you two together again.
+
+Steps: download the fresh kit with Python urllib, init the entry directory, write a stdlib main.py that writes the exact sentence plus a newline to entry.txt in $MAKEFUN_OUTPUT_DIR when set and prints it to stdout, write README.md with the three live slug-prefixed make.fun badges linked to the bounty page, write prompt.txt, run and verify entry.txt, edit main.py with a real revision, run and verify again, commit main.py README.md prompt.txt (and LICENSE if present), create the new public GitHub repo not-seating-you-two-5olh, seed, push, fill in the repo About (description, bounty homepage, topics makefun,ai-agents,bounties,growth), and verify. Do not submit; the coordinator runs the finisher.
